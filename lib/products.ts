@@ -1,0 +1,86 @@
+export const products = [
+  {
+    id: "PROD-1",
+    name: "Wireless Earbuds Pro",
+    category: "Audio",
+    price: 59,
+    stock: 40,
+    description: "Noise-isolating wireless earbuds with long battery life.",
+  },
+  {
+    id: "PROD-2",
+    name: "Gaming Laptop",
+    category: "Computers",
+    price: 1299,
+    stock: 12,
+    description: "High-performance laptop designed for gaming and content creation.",
+  },
+  {
+    id: "PROD-3",
+    name: "Mac Mini",
+    category: "Computers",
+    price: 1599,
+    stock: 8,
+    description: "Compact desktop computer for work, development, and media.",
+  },
+  {
+    id: "PROD-4",
+    name: "Phone Case (Black)",
+    category: "Accessories",
+    price: 15,
+    stock: 120,
+    description: "Slim black protective phone case.",
+  },
+  {
+    id: "PROD-5",
+    name: "Smart Watch",
+    category: "Wearables",
+    price: 199,
+    stock: 30,
+    description: "Fitness and notification smartwatch with heart-rate tracking.",
+  },
+  {
+    id: "PROD-6",
+    name: "Mechanical Keyboard",
+    category: "Accessories",
+    price: 89,
+    stock: 25,
+    description: "Backlit mechanical keyboard with tactile switches.",
+  },
+  {
+    id: "PROD-7",
+    name: "Portable Bluetooth Speaker",
+    category: "Audio",
+    price: 79,
+    stock: 35,
+    description: "Water-resistant portable speaker with 20-hour battery life.",
+  },
+  {
+    id: "PROD-8",
+    name: "USB-C Hub",
+    category: "Accessories",
+    price: 49,
+    stock: 60,
+    description: "Seven-port USB-C hub with HDMI and card-reader support.",
+  },
+  {
+    id: "PROD-9",
+    name: "Wireless Gaming Mouse",
+    category: "Accessories",
+    price: 69,
+    stock: 45,
+    description: "Lightweight wireless mouse with adjustable DPI and RGB lighting.",
+  },
+  {
+    id: "PROD-10",
+    name: "4K Webcam",
+    category: "Office",
+    price: 129,
+    stock: 22,
+    description: "Ultra-HD webcam with autofocus and built-in noise reduction.",
+  },
+];
+
+export function findProduct(productId: string) {
+  return products.find((product) => product.id === productId);
+}

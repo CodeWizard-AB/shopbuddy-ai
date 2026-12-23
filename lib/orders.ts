@@ -26,6 +26,15 @@ export const orders = [
     eta: "Next Monday",
     address: "221B Baker Street, London",
   },
+   {
+    id: "ORD-2002",
+    customerId: "CUST-3",
+    item: "Mac Mini",
+    price: 1599,
+    status: "processing",
+    eta: "Next Tuesday",
+    address: "221B Baker Street, London",
+  },
 ];
 
 export function findOrder(orderId: string) {
